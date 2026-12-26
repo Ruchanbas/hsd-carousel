@@ -32,6 +32,7 @@
 ## Logo
 
 - Logo görseli 440 x 154 pikselse left 320, top 1184. Başka ölçüdeki logoda görünen işaret sayfanın üçte biri kadar olur.
+- Logonun arkası saydam olsun. Beyaz zeminli dosya geldiyse kullanıcıdan saydam PNG iste. Yoksa logoyu boydan boya beyaz şeridin üstüne koy, sahnenin ortasında beyaz kutu bırakma.
 - Logo görselin içinde ortalı değilse `kulup.md` dosyasındaki yatay kaydırma değerini left değerine ekle.
 - Zemin koyu ya da canlı renkliyse logonun altına boydan boya açık renkli bir şerit koy: y 1206, 144 yüksek. Ortaya konan küçük kutu sonradan eklenmiş gibi görünür.
 - Ortak etkinlik gönderilerinde logonun yerini kullanıcıya sor.

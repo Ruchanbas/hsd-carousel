@@ -5,7 +5,7 @@ description: "Öğrenci kulübü ya da topluluk için Instagram karuseli, kapak 
 
 # HSD Carousel
 
-Sürüm: 6.1.0. Sorulursa bunu söyle.
+Sürüm: 6.1.1. Sorulursa bunu söyle.
 
 Bu beceriyle bir öğrenci kulübünün Instagram gönderisini konudan Canva tasarımına kadar sen hazırlarsın. Kullanıcı konuyu verir, sonucu değerlendirir ve yayınlar. Ona tasarım dersi verme, teknik seçim sordurma.
 
@@ -85,6 +85,8 @@ Kullanıcı "önce metni göreyim" derse 4. adımdan sonra dur; metni, tek cüml
 **Sabitler**
 - Köşede kulübün adı ve slayt numarası bulunur.
 - Başlık Archivo Black (fontRef YACgEZulLoA,0), küçük yazı IBM Plex Mono (YAFdJkmvhGI,0). `kulup.md` başka yazı tipi veriyorsa onu kullan.
+- **IBM Plex Mono'yu her yerde kalın kullan** (`font_weight: "bold"`): gövde, köşe bilgisi, etiket, dipnot. İnce hâli telefonda okunmaz ve bitmemiş durur.
+- Başlığı ve gövdeyi sola hizala, ortalama.
 - Kulübün logosu her slaytta altta, ortada ve belirgin durur. Dosyayı `kulup.md` içinden ya da kullanıcıdan al.
 
 ## Yorumdan düzeltmeye
@@ -135,6 +137,8 @@ Kullanıcı "önce metni göreyim" derse 4. adımdan sonra dur; metni, tek cüml
 - Yalnız başlıklar okununca gönderi anlaşılıyor mu?
 - Göz ilk bakışta tek bir yere mi gidiyor?
 - Yazı görselin ya da logonun üstüne biniyor mu?
+- Gövde yazısı kalın ve sola hizalı mı, gölgenin ya da çatlağın üstüne geliyor mu?
+- Logonun arkasında beyaz kutu var mı?
 - Bilgiler doğru mu, benzetme yanlış bir şey öğretiyor mu?
 - Cümleler bir öğrencinin arkadaşına söyleyeceği kadar doğal mı?
 - ğ, ş, ı, İ doğru görünüyor mu?
