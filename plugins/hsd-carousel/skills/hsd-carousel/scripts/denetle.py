@@ -12,13 +12,13 @@ kelimeler = lambda s: KELIME.findall(kucuk(s))
 SOZCUK = set("de da ki ya bile zaten işte hani meğer artık hele galiba belki tabii yani hatta üstelik sanki yoksa madem diye oysa halbuki ama hep hiç ise mi mı mu mü".split())
 ULAC = re.compile(r"\w+(ıp|ip|up|üp|arak|erek|ınca|ince|unca|ünce|rken|yken|madan|meden|[dt][ıiuü]kça|[dt][ıiuü]kçe|[dt][ıiuü]ğ[ıiuü]nda|[dt][ıiuü]ğ[ıiuü]nde)$")
 CEKIM = re.compile(r"\w+([ıiuü]yor(um|sun|uz|sunuz|lar)?|m[ıiuü]ş(ler|lar)?|[dt][ıiuü](m|n|k|ler|lar)?|[aeıiuü]r(sın|sin|lar|ler)?|m[ae]z(sın|sin)?|[ae]c[ae][kğ]\w*|m[ae]l[ıi])$")
-CEVIRI = ["tarafından", "sahip", "bir şekilde", "olarak", "gerçekleştir", "sağlamak", "sunuyor", "yer alıyor", "anlamına gel", "söz konusu", "önemli ölçüde", "beraberinde", "deneyim", "keşfet", "maktadır", "mektedir"]
+CEVIRI = ["tarafından", "sahip", "bir şekilde", "olarak", "gerçekleştir", "sağlamak", "sunuyor", "yer alıyor", "anlamına gel", "söz konusu", "önemli ölçüde", "beraberinde", "deneyim", "keşfet"]
 KLISE = ["hazır mısın", "kapılarını arala", "kapılarını aç", "geride bırak", "mutluluk duy", "gururla", "yolculuğumuz", "bir yolculu", "serüven", "geleceğe yön", "fark yarat", "yorumlarda buluş", "sizi bekliyor", "seni bekliyor", "perde arkası", "biliyor muydun", "dopdolu", "ilham", "kaçırma"]
 
 YAKIN = re.compile(r"ankara|türkiye|istanbul|kampüs|odtü|erzurum|anadolu|osmanlı")
 DERS = ["bu hikâye bize", "bize öğretti", "unutma ki", "asla pes", "vazgeçme", "ders alma", "başarının sırrı", "hayallerin", "küçük adımlar"]
 # seriler aynı sese dönmesin diye seriye uymayan kural burada kapatılır
-MUAF = {"evrak": ("kopuk", "ad", "kisa", "tanik", "kucuk", "ulac", "mis", "sapma", "okur", "yakin"), "101": ("ad", "tanik", "ulac", "sapma", "yakin"), "dil": ("ad", "sapma"), "neden": ("yakin",)}
+MUAF = {"evrak": ("kopuk", "ad", "kisa", "tanik", "kucuk", "ulac", "mis", "sapma", "okur", "yakin", "resmi"), "101": ("ad", "tanik", "ulac", "sapma", "yakin"), "dil": ("ad", "sapma"), "neden": ("yakin",)}
 MIS = re.compile(r"\w*m[ıiuü]ş(ler|lar|t[ıiuü]r)?$")
 DONUM = "meğer derken halbuki oysa neyse".split()
 
@@ -52,7 +52,7 @@ def cumleler(t):
 def denetle(t):
     sl, bulgu, butun = list(slaytlar(t)), [], []
     m = re.search(r"(?mi)^#\s*seri:\s*(\S+)", t)
-    muaf = MUAF.get(m and m[1], ())
+    muaf = MUAF.get(m and kucuk(m[1]), ())
     for i, (bas, gov) in enumerate(sl, 1):
         bk, cs = kelimeler(bas), cumleler(gov)
         butun += [bas] + cs
@@ -71,6 +71,8 @@ def denetle(t):
             for x in liste:
                 if re.search(r"(?<!\w)" + re.escape(x), h):
                     ek(f"{ad}: «{x}»")
+        if "resmi" not in muaf and re.search(r"m[ae]kt[ae]d[ıi]r", h):
+            ek("çeviri izi: «-maktadır, -mektedir»")
         if "tanik" not in muaf and 1 < i < len(sl) and not soz and not re.search(r"\d|“|\"|[a-zçğıöşü,:;] [A-ZÇĞİÖŞÜ][a-zçğıöşü]+|[A-ZÇĞİÖŞÜ]\w+['’]", gov):
             ek("sayı, ad ya da söz yok. Kim, nerede, ne kadar?")
     w = kelimeler(" ".join(butun))
@@ -126,6 +128,9 @@ def sina():
     assert "-miş ile" in m and "sapma" in m and "birden çok" in m, m
     assert len(dizi([tekduze + "\n\nSence kim?"] * 4)) == 2 and not dizi([kotu, iyi, tekduze])
     assert any("yalnız ad" in x for _, x in denetle(kotu)) and not any("yalnız ad" in x or "kısa" in x for _, x in denetle("# seri: evrak\n" + kotu)), "muafiyet"
+    assert denetle("# seri: Evrak\n" + kotu) == denetle("# seri: evrak\n" + kotu), "seri adında büyük harf"
+    resmi = lambda s: any("-maktadır" in x for _, x in denetle(s + "Kim yaptı?\nİş yapılmaktadır, sonuç görülmektedir."))
+    assert resmi("") and not resmi("# seri: evrak\n"), "resmî ek"
     kopuk = "Neden 0?\nSayma 0'dan başlar.\n\n" + "\n\n".join(["Uzaklık bu.\nBaşta durur, bakar 5 kez."] * 5)
     m = " ".join(x for _, x in denetle(kopuk)); assert "kopuk" in m and "giriş yok" not in m, m
     assert "giriş yok" in " ".join(x for _, x in denetle(kopuk.replace("?", ".")))

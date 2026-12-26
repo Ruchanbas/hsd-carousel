@@ -5,7 +5,7 @@ description: "Öğrenci kulübü ya da topluluk için Instagram karuseli, kapak 
 
 # Karusel tasarımı
 
-Sürüm: 5.2.0 (26 Aralık 2026). Sorulduğunda bu bilgi verilir.
+Sürüm: 5.2.1 (26 Aralık 2026). Sorulduğunda bu bilgi verilir.
 
 Bu beceri, bir öğrenci kulübünün Instagram karusellerini konudan Canva tasarımına kadar hazırlar. Kulübe özgü bilgiler `references/kulup.md` dosyasında tutulur. Tasarım kararlarını Claude verir; kullanıcı konuyu belirler, değerlendirir ve yayınlar. Kullanıcıya tasarım dersi ya da ödev verilmez, teknik seçim sorulmaz. İstek tasarımı bozacaksa gerekçesiyle belirtilir.
 

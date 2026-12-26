@@ -78,7 +78,7 @@ Uzak olay bir noktada okurun çevresine bağlanır. Beş yol vardır; hep aynıs
 
 ## Sınırlar
 
-- Yazarın metni **kopyalanmaz.** Cümlesi alınmaz, işleyişi alınır. Yaşar Kemal, Sait Faik, Haldun Taner ve Cahit Arf'ın eserlerinde telif sürmektedir.
+- Yazarın metni **kopyalanmaz.** Cümlesi alınmaz, işleyişi alınır. Yaşar Kemal, Haldun Taner ve Cahit Arf'ın eserlerinde telif sürmektedir.
 - Eski kelimeler üslup kazandırmaz. Ömer Seyfettin'in ritmi alınır, "mamafih" gibi kelimeleri alınmaz.
 - Deyimler üst üste kullanılmaz, bölümde en çok iki tanedir.
 - Sayılar göstergedir. Sapmayı büyütmek için cümle uzatılmaz, metin sesli okunur.

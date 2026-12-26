@@ -1,6 +1,6 @@
 # Kulüp ayarları
 
-Kulübe özgü bütün bilgiler bu dosyada tutulur, diğer dosyalar genel kuralları içerir. Beceriyi kendi kulübünüzde kullanmak için boş alanları doldurun. Boş alanlar eksik sayılmaz: Claude gereken bilgiyi iş sırasında sorar.
+Kulübünüzle ilgili bilgileri buraya yazın, Claude her gönderide buraya bakıyor. Hepsini doldurmanız şart değil, boş bıraktığınız bir şey lazım olursa Claude size sorar.
 
 ## Kimlik
 
@@ -22,14 +22,14 @@ Kulübe özgü bütün bilgiler bu dosyada tutulur, diğer dosyalar genel kurall
 
 ### HSD kulüpleri için logo kuralı
 
-Huawei Student Developers (HSD) kulüplerinde aşağıdaki kural uygulanır. Diğer kulüpler bu bölümü silebilir.
+Kulübünüz bir Huawei Student Developers (HSD) kulübüyse Claude bu kurallara uyar. Değilse bu bölümü silebilirsiniz.
 
-- Kulübün kendi HSD logosu her slaytta, altta ortada ve belirgin biçimde yer alır. Logosuz gönderi tamamlanmış sayılmaz.
-- Logo dosyası kulüpten alınır. Yeniden çizilmez, rengi değiştirilmez, köşeye küçültülmez, üstüne yazı ya da nesne gelmez.
-- Logo yerine yalnız "HSD" yazısı kullanılmaz.
-- Zemin koyu ya da canlı renkse logonun altına boydan boya açık renkli şerit konur.
-- Huawei'nin şirket logosu, onay veren kişi ya da birim izin vermeden eklenmez: gönderi şirketten çıkmış gibi görünür.
-- Ölçüler `yerlesim.md` dosyasındadır.
+- Kulübün kendi HSD logosu her slaytta altta, ortada ve rahatça görünecek büyüklükte durur. Logosu olmayan gönderi bitmiş sayılmaz.
+- Claude logo dosyasını kulüpten ister. Logoyu kendisi çizmez, rengini değiştirmez, küçültüp köşeye almaz, üstüne de bir şey koymaz.
+- Logonun yerine sadece "HSD" yazıp geçmez.
+- Zemin koyu ya da canlı renkliyse logo kaybolmasın diye altına boydan boya açık renkli bir şerit koyar.
+- Huawei'nin şirket logosunu, yukarıda yazdığınız kişi ya da birim onay vermeden eklemez, çünkü gönderi şirketten çıkmış gibi görünür.
+- Logonun ölçüleri `yerlesim.md` dosyasında yazıyor.
 
 ## Canva (isteğe bağlı)
 
@@ -42,7 +42,7 @@ Huawei Student Developers (HSD) kulüplerinde aşağıdaki kural uygulanır. Di�
 | Herkesin dilinde: örnek alınacak sayılar | |
 | Hazır görseller (sarı şerit, boş raf, kapak sahnesi) | |
 
-İlk sayıda örnek bulunmaz. Görünüm `SKILL.md` içindeki "Seriler" tablosundan ve `yerlesim.md` ölçülerinden kurulur, biten sayının kodu buraya eklenir.
+İlk gönderide burası boş kalır, Claude görünümü `SKILL.md` içindeki "Seriler" tablosuna ve `yerlesim.md` ölçülerine bakıp kurar. Gönderi bitince kodunu buraya yazarsanız sonrakini ona benzetir.
 
 ## Yerel kaynaklar
 

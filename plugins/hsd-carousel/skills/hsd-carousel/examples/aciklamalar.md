@@ -16,7 +16,7 @@ Slayt konuyu anlatır, açıklama ayrıntıyı ve kaynağı verir. Düzen sabitt
 
 29 Şubat 2000'de doğan biri, 24 yaşına girdiği gün takvimde kendi gününü daha altıncı kez gördü.
 
-Artık yıl kuralı 4'e bölünen yıllar için geçerli ama 100'e bölünenlerde yalnız 400'e de bölünürse. 2000 bu yüzden artık yıldı, 2100 olmayacak.
+Artık yıl dört yılda bir geliyor, ama yıl 100'e bölünüyorsa 400'e de bölünmesi lazım. 2000 bu yüzden artık yıldı, 2100 ise olmayacak.
 
 29 Şubat doğumlu kaç kişi tanıyorsun?
 
