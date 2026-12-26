@@ -1,57 +1,65 @@
 # HSD Carousel
 
-Öğrenci kulüpleri ve topluluklar için Türkçe Instagram karuseli hazırlayan Claude becerisi. Konuyu yazarsınız; metin, Canva tasarımı ve gönderi açıklaması hazırlanır.
+Öğrenci kulüplerinin Instagram hesabı için kaydırmalı gönderi hazırlayan bir Claude becerisi (skill). Konuyu siz verirsiniz; Claude araştırır, metni yazar, Canva'da tasarımını kurar, gönderinin altına konacak açıklamayı da hazırlar.
 
 *A Claude skill that turns a topic into a Turkish Instagram carousel for student clubs: researched copy, an editable Canva design and a caption.*
 
-## Neden?
+## Ne işe yarıyor?
 
-Genel bir istemle hazırlanan gönderiler çoğu zaman birbirine benzer: çeviri gibi duran cümleler, her kulübün paylaşabileceği içerik. Bu beceri Claude'a dört gönderi serisi, Türkçe yazım kuralları, tasarım ölçüleri ve kalite denetimi verir.
+Yapay zekâya gönderi yazdırınca çoğu zaman İngilizceden çevrilmiş gibi duran, hangi kulübün paylaştığı da belli olmayan metinler çıkıyor. Bu beceri Claude'a hem Türkçe düşünüp yazmayı hem de her gönderide aynı tasarım düzenini tutturmayı öğretiyor.
 
-| Sıradan taslak | Beceriyle hedeflenen |
+| Sık karşılaşılan metin | Bu beceriyle yazılan |
 | --- | --- |
 | Algoritma, problem çözme adımları bütünüdür. | Algoritma, bir işi bitiren adımların listesi. |
 | Bilgisayarlar kesinlik gerektirir. | Tarif “biraz tuz” diyebiliyor, bilgisayara ise birazın kaç gram olduğunu söylemen gerekiyor. |
 
-## Seriler
+## Dört seri
 
-| Seri | İçerik |
-| --- | --- |
-| **Neden böyle?** | Her gün görülen bir şeyin sebebi |
-| **101** | Bir kavramın sıfırdan anlatımı |
-| **Gelen evrak** | Resmî belge biçiminde öğrenci mizahı |
-| **Herkesin dilinde** | Haftanın gündemi ve genel kültür |
+Her konu aynı kalıba girmesin diye dört ayrı seri var. Hangisinin uyacağını Claude konuya bakıp kendisi seçiyor.
 
-Her seriden tam bir örnek metin [burada](plugins/hsd-carousel/skills/hsd-carousel/examples/mimari-ornek.md).
+| Seri | Ne anlatır? | Örnek |
+| --- | --- | --- |
+| **Neden böyle?** | Her gün gördüğümüz bir şeyin sebebini | Şubat neden bazen 29 çekiyor? |
+| **101** | Bir konuyu, hiç bilmeyen birine en baştan | Algoritma 101 |
+| **Gelen evrak** | Öğrencilik hâllerini, resmî belge kılığında | Geri gelmeyen kalem için tutulan tutanak |
+| **Herkesin dilinde** | O günlerde herkesin konuştuğu konuyu | Dünya kaç gram? |
+
+Bu dört örneğin tamamını [buradan okuyabilirsiniz](plugins/hsd-carousel/skills/hsd-carousel/examples/mimari-ornek.md).
 
 ## Kurulum
 
-[claude.ai](https://claude.ai) üzerinde, bilgisayardan:
+Bilgisayardan [claude.ai](https://claude.ai) adresine girin:
 
-1. **Settings > Capabilities** bölümünde "Code execution and file creation" ayarını açın.
-2. **Plugins** sayfasında **Add > Add marketplace > Add from a repository** seçeneğine girip `Ruchanbas/hsd-carousel` yazın.
-3. Listeden **hsd-carousel** eklentisini ekleyin.
-4. Tasarım için aynı sayfadan **Canva** hesabınızı bağlayın. Canva yoksa yalnız metin hazırlanır.
+1. **Settings > Capabilities** sayfasında "Code execution and file creation" ayarını açın.
+2. **Plugins** sayfasında **Add > Add marketplace > Add from a repository** yolunu izleyip `Ruchanbas/hsd-carousel` yazın.
+3. Listede çıkan **hsd-carousel** eklentisini ekleyin.
+4. Tasarım da istiyorsanız aynı sayfadan Canva hesabınızı bağlayın. Bağlamazsanız Claude yalnızca metni yazar.
 
-Claude Code için:
+Claude Code kullanıyorsanız tek satır yeter:
 
 ```
 /plugin install hsd-carousel --marketplace Ruchanbas/hsd-carousel
 ```
 
-## Kullanım
+## Nasıl kullanılır?
 
-- *Algoritma hakkında bir 101 karuseli hazırla, önce metni göster.*
-- *Bu hafta ne paylaşabiliriz? Üç konu öner.*
-- *Bu taslağı değerlendir.*
+Yeni bir sohbet açıp ne istediğinizi yazın, eksik kalan bir şey olursa Claude sorar. Örneğin:
 
-## Kendi kulübünüze uyarlama
+- *Algoritma hakkında bir 101 hazırla, önce metni göreyim.*
+- *Bu hafta ne paylaşsak? Üç konu öner.*
+- *Şu taslağa bak, sence neresi olmamış?*
 
-Depoyu çatallayıp (fork) [`kulup.md`](plugins/hsd-carousel/skills/hsd-carousel/references/kulup.md) dosyasını doldurun: kulübün adı, logosu, şehri ve etiketi. Kurulumda `Ruchanbas` yerine kendi GitHub adınızı yazın, yoksa boş dosya kurulur. Dosya boş kalırsa Claude gereken bilgiyi iş sırasında sorar. HSD kulüpleri için logo kullanım kuralı dosyada hazırdır.
+## Kendi kulübünüz için
 
-## Metin denetleyicileri
+Depoyu fork'layıp [`kulup.md`](plugins/hsd-carousel/skills/hsd-carousel/references/kulup.md) dosyasına kulübünüzün adını, şehrini, logosunu ve etiketini yazın. Kurarken de `Ruchanbas` yerine kendi GitHub adınızı kullanın, yoksa sizin doldurduğunuz dosya yerine buradaki boş hâli kurulur.
 
-Metin, tasarıma geçmeden önce iki Python betiğinden geçer. `denetle.py` çeviri kalıplarını, kopuk cümleleri ve klişeleri; `mimari.py` slaytların serinin düzenine uyup uymadığını denetler. Ek kütüphane gerekmez. Metnin ilk satırı seriyi, köşeli ayraçlar slaydın işini belirtir:
+Bununla uğraşmak istemezseniz dosyayı boş bırakın, Claude lazım olan bilgiyi sırası gelince sorar. HSD kulüplerinin logoyu nereye ve nasıl koyacağı ise dosyada hazır yazıyor.
+
+## Metni kontrol eden betikler
+
+Claude metni bitirince iki küçük Python betiği çalıştırıyor. `denetle.py` çeviri kokan cümleleri, kopuk anlatımı ve kulüp klişelerini yakalıyor; `mimari.py` de slaytların o serinin sırasına uyup uymadığına bakıyor. Çalışmaları için Python yeterli, ayrıca bir şey kurmanız gerekmiyor.
+
+Kendi yazdığınız metni de kontrol edebilirsiniz. İlk satıra seriyi, her slaydın başına da o slaydın işini yazın:
 
 ```
 # seri: 101
@@ -62,20 +70,23 @@ Makarnayı paketin arkasına bakıp yapıyorsun ya, aslında bir algoritmayı uy
 ...
 ```
 
+Sonra betikleri çalıştırın:
+
 ```
 cd plugins/hsd-carousel/skills/hsd-carousel/scripts
 python3 denetle.py metin.txt
 python3 mimari.py metin.txt
-python3 denetle.py --sina && python3 mimari.py --sina   # testler
 ```
 
-## Bilinmesi gerekenler
+Betiklerde bir şey değiştirirseniz ikisini de `--sina` ile çalıştırıp testlerin geçtiğine bakın.
 
-- Gönderi yayınlanmaz, son karar size aittir. Yayından önce metni bir kişinin daha okuması önerilir.
-- Görsel üretimi Canva hesabınızın yapay zekâ hakkını kullanır.
+## Bilmekte fayda var
 
-## Hakkında
+- Claude sizin yerinize hiçbir şey paylaşmaz. Paylaşmadan önce metni bir arkadaşınıza okutun, sizin gözünüzden kaçanı o görür.
+- Görseller Canva hesabınızdaki yapay zekâ hakkıyla üretilir.
 
-HSD OSTİMTECH öğrenci kulübünün sosyal medya çalışmaları için geliştirildi, ardından her kulübün kullanabileceği hâle getirildi. Kulübün logosu ve tasarımları bu depoda yer almaz.
+## Nereden çıktı?
 
-Öneri ve hatalar için issue açabilirsiniz. [MIT](LICENSE) lisanslıdır.
+HSD OSTİMTECH öğrenci kulübünün Instagram hesabı için hazırlandı, sonra başka kulüpler de kullanabilsin diye açık kaynak oldu. Kulübün kendi logosu ve tasarımları burada yer almıyor.
+
+Bir hata görürseniz ya da aklınıza bir fikir gelirse issue açın. Proje [MIT lisanslı](LICENSE), dilediğiniz gibi kullanıp değiştirebilirsiniz.
