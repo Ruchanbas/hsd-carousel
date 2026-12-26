@@ -39,6 +39,12 @@
 
 Doğrulanmayan bilgi slayda girmez. Mizah gönderisinde sayılar kurmaca olabilir; bu durumda gerçek kişi ve kurum adı geçmez.
 
+## Güncel konu
+
+- O haftanın gündemi web'den doğrulanır. Bulunamıyorsa uydurulmaz, kullanıcıya söylenir.
+- Siyaset, ölüm ve afet, birinin özel hayatı, dava, takım kavgası ve fiyat tahmini konu yapılmaz.
+- Yeni bir kural ya da düzenleme, okurun ne yapacağını anlatıyorsa uygundur; doğru mu yanlış mı tartışmasına girilmez.
+
 ## Son slayt
 
 Konuyu tek cümleyle toplar ve tek istekle biter. Soruyla bitiyorsa aşağıdaki kurallar geçerlidir.

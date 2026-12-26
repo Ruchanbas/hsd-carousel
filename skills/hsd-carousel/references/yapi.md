@@ -26,6 +26,12 @@ Hazır bir kalıptan başlama, okurun sorularından başla.
 
 Bu tablo başlangıç noktasıdır. Konu başka bir sıra istiyorsa konuyu izle.
 
+## Anlatırken
+
+- Bir slaytta bir yeni kelime kullan. Tanımlamadığın kelimeyle tanım yapma.
+- Kavram anlatıyorsan bir de örnek olmayanı göster: neye benziyor ama o değil?
+- Bir adın ya da âdetin nereden geldiğine dair yaygın hikâye çoğu zaman yanlıştır, kaynaktan doğrula.
+
 ## Sınama
 
 - Slaytların yeri değişince gönderi bozuluyor mu? Bozulmuyorsa slaytlar birbirine bağlı değildir.

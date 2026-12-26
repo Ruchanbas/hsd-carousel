@@ -8,12 +8,12 @@
 | --- | --- |
 | Yan boşluk | Her iki yanda en az 72 px |
 | Üst satır (kulüp adı, slayt numarası) | y 66 ile 110 |
-| Başlık | y 140'tan başlar, en çok iki ya da üç satır |
-| Gövde yazısı ve görsel | Başlığın altından y 1186'ya kadar |
+| Başlık | Kapakta y 124, içeride y 132 ile 176 arasından başlar; iki, en çok üç satır |
+| Nesne ve gövde yazısı | Başlığın altından y 1186'ya kadar |
 | Logo | y 1186'nın altı, ortada |
 
 - Instagram profil ızgarası sayfayı 3:4 kırpar, iki yandan 34'er piksel gider.
-- Gövde yazısı ile görsel üst üste binmez. Yer yetmiyorsa cümleyi kesmek yerine başlığı küçült.
+- Fotoğraf bütün sayfayı kaplar, yazı onun boş yerine gelir. Gövde yazısı **nesnenin** üstüne binmez. Yer yetmiyorsa cümleyi kesmek yerine başlığı küçült.
 - Yazı, anlattığı nesnenin hemen yanında ya da altında durur.
 
 ## Yazı ve sahne ölçüleri
@@ -22,7 +22,7 @@
 | --- | --- | --- |
 | Başlık | 116 ile 200 punto, y 124'ten başlar | 66 ile 98 punto, y 132 ile 176 arasından başlar |
 | Gövde | 38 punto, en çok üç satır | 34 ile 38 punto, en çok dört satır |
-| Sahne | Bütün sayfa, nesne y 480 ile 1080 arasında | Bütün sayfa, nesne y 380 ile 950 arasında |
+| Sahne | Bütün sayfa, nesne y 460 ile 1000 arasında | Bütün sayfa, nesne y 380 ile 950 arasında |
 | Gövdenin yeri | Nesnenin altı ya da yanındaki boşluk | Nesnenin altı, son satır y 1186'da biter |
 
 - Fotoğraf her slaytta sayfayı kenardan kenara kaplar. Sayfanın ortasına çerçeveli resim koyma.
@@ -34,14 +34,23 @@
 `edit-design-v2` kodunun başına koy. Yazı tipi, kalınlık ve hizalama unutulmaz.
 
 ```js
+const PAGE="SAYFA_KIMLIGI";            // read-design sonucundaki sayfa kimliği
 const AB="YACgEZulLoA,0", MONO="YAFdJkmvhGI,0", ops=[];
-const baslik=(text,top,left,width,font_size,color,o={})=>ops.push(add_text({page_id:PAGE,text,top,left,width,font_size,color,font_ref:AB,line_height:1.05,letter_spacing:-0.03,text_align:"start",...o}));
+const baslik=(text,top,left,width,font_size,color,o={})=>ops.push(add_text({page_id:PAGE,text,top,left,width,font_size,color,font_ref:AB,font_weight:"normal",line_height:1.05,letter_spacing:-0.03,text_align:"start",...o}));
 const yazi=(text,top,left,width,font_size,color,o={})=>ops.push(add_text({page_id:PAGE,text,top,left,width,font_size,color,font_ref:MONO,font_weight:"bold",line_height:1.36,text_align:"start",...o}));
 const kutu=(top,left,width,height,color,o={})=>ops.push(add_shape({page_id:PAGE,top,left,width,height,color,...o}));
-const kart=(top,left,width,height,color)=>{kutu(top+10,left+12,width,height-10,"#1A0A08",{opacity:0.3});kutu(top,left,width,height,color);};
+const kart=(top,left,width,height,color,dx=12,dy=10,o={})=>{kutu(top+dy,left+dx,width,height,"#1A0A08",{opacity:0.3,...o});kutu(top,left,width,height,color,o);};
+const foto=(media_id,top=0,left=0,width=1080,height=1350)=>ops.push(add_image({page_id:PAGE,media_id,top,left,width,height}));
+
+// sıra: fotoğraf, yazı, logo
+foto("FOTOGRAF_KODU");
+baslik("Birinci satır\nikinci satır",150,66,960,120,"YAZI_RENGI");
+yazi("Gövdenin ilk satırı\nikinci satırı",1088,72,936,38,"YAZI_RENGI");
+foto("LOGO_KODU",1184,320,440,154);
+return ops;
 ```
 
-`PAGE` sayfanın kimliğidir. Fotoğrafı önce, logoyu en son ekle. Satırları elle böl (`\n`), köşe bilgisini y 78'e 32 puntoyla yaz.
+Kod boş sayfa içindir; sayfa bir kopyaysa eski öğeleri önce sil, yoksa yenileri üstlerine gelir. Büyük harfli yerleri kendi değerlerinle doldur. Kartın gölgesini fotoğraftaki yöne göre `dx` ve `dy` ile ayarla, eğmek için son değere `{rotation: 2}` yaz. Kodun `return ops;` ile bittiğine dikkat et. Satırları elle böl (`\n`), köşe bilgisini y 78'e 32 puntoyla yaz.
 
 ## Logo
 

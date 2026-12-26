@@ -19,7 +19,19 @@ Görsel üretmeden önce şu beş satırı yaz. Bütün slaytlar bu beş satıra
 - Malzeme elle tutulur olsun: çatlak sıva, boyalı ahşap, çizilmiş metal, buruşuk kâğıt, keçe, fayans. Kusursuz ve parlak yüzey yapay durur.
 - Zemin rengi malzemenin kendi rengidir. SKILL.md içindeki paletlerden birini al, zemini en geniş renge, nesneyi vurgu rengine yaklaştır.
 - Kulübün `kulup.md` içinde kayıtlı bir serisi ya da örnek tasarımı varsa dünya oradan gelir. Örnek tasarım açılıyorsa onu kopyala.
-- Kulübün önceki gönderisi elindeyse yanına koy. Aynı dünyayı ikinci kez kullanma, ama yazı tipi, logo yeri ve köşe bilgileri aynı kalsın.
+- Kulübün önceki gönderisi elindeyse yanına koy. Aynı serinin sayıları aynı dünyayı paylaşır. Seri dışı gönderide aynı dünyayı ikinci kez kullanma, ama yazı tipi, logo yeri ve köşe bilgileri aynı kalsın.
+
+### İçeriğe göre görünüm
+
+| İçerik | Görünüm |
+| --- | --- |
+| Ekip hikâyesi, kulis, çağrı | Fotokopi, düşük toner; gerçek el yazısı varsa defter |
+| Alet, araç, masa | Gerçek nesne, numaralı envanter |
+| Takvim, koşul, sponsor | İsviçre ızgarası, basılı kâğıt ya da pano üstünde |
+| Dönem özeti, sayılar | Bölmeli düzen, ama kapakta değil |
+| Hackathon, oyun gecesi | Piksel ya da Y2K, eski bir ekranın içinde |
+
+Bu görünümler de gerçek bir malzemenin ve ışığın içinde durur. Akımın biçimini değil sebebini al, o sebep kulüpte yoksa akımı kullanma. Güncel akım iddiasını web'den doğrulamadan söyleme.
 
 ## 2. Slaytları sahneye dağıt
 
@@ -44,7 +56,7 @@ Canva'da `generate-image` kullan. İstemi İngilizce yaz ve şu sırayı koru:
 Realistic photograph, vertical 4:5. [Yer ve malzeme, aşınmış yanıyla].
 [Nesne: ne, ne renk, neyden yapılmış], placed at [yatay %, dikey %], filling about [%] of the frame.
 [Işığın yönü ve sertliği], long hard shadow falling to [yön]. [Saat].
-The top [30-40]% is empty [zemin malzemesi] for a headline, one even tone without chips, cracks or stains; the bottom 14% is calm and empty.
+The top [30-40]% is empty [zemin malzemesi] for a headline, one even tone without chips, cracks or stains; the bottom 28% is one calm even tone, also empty.
 Slight imperfections only around the object and along the edges: [çizik, toz, boya kabarması]. Matte surfaces, natural colour, shallow grain.
 No text, no letters, no numbers, no logos, no people's faces, no extra objects, no plastic gloss, no 3D render look.
 ```
