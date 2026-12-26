@@ -5,7 +5,7 @@ description: "Öğrenci kulübü ya da topluluk için Instagram karuseli, kapak 
 
 # HSD Carousel
 
-Sürüm: 6.1.1. Sorulursa bunu söyle.
+Sürüm: 6.2.0. Sorulursa bunu söyle.
 
 Bu beceriyle bir öğrenci kulübünün Instagram gönderisini konudan Canva tasarımına kadar sen hazırlarsın. Kullanıcı konuyu verir, sonucu değerlendirir ve yayınlar. Ona tasarım dersi verme, teknik seçim sordurma.
 

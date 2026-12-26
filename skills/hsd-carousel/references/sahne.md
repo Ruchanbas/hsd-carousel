@@ -59,6 +59,7 @@ Canva art arda isteklerde bekletir. Yedi slayt için üç ya da dört görsel ye
 
 - **Kırpma:** Büyük bir kareyi başka yerinden ve başka yakınlıkta kullan.
 - **Aynalama:** Aynı zemini bir düz, bir yatay aynalı koy (`flip_media`), kenarlar birleşir. Sert yan ışıkta aynalama gölgeyi ters çevirir, o durumda kırpmayı seç.
+- **Kaydırma:** Nesne yanlış yükseklikte çıktıysa yeni görsel isteme, görseli kaydır. Açılan boşluğa aynı görselin dikey aynasını koy (`flip_media`, axis "vertical").
 - **Panorama:** Tek yatay görseli iki slayda böl (`yerlesim.md`).
 - **Boş zemin:** Nesnesiz bir kare üret. Şema ve kart slaytlarında zemin olur.
 
