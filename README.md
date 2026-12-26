@@ -1,59 +1,105 @@
-# HSD Carousel
+<h1 align="center">HSD Carousel</h1>
 
-Öğrenci kulüplerinin Instagram hesabı için kaydırmalı gönderi hazırlayan bir Claude becerisi. Siz konuyu yazıyorsunuz, Claude metni yazıp tasarımı Canva'da kuruyor.
+<p align="center">
+  Öğrenci kulüpleri için Instagram gönderisi hazırlayan Claude becerisi
+</p>
 
-*A Claude skill that makes Turkish Instagram carousels for student clubs.*
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FRuchanbas%2Fhsd-carousel%2Fmain%2Fplugins%2Fhsd-carousel%2F.claude-plugin%2Fplugin.json&query=%24.version&label=s%C3%BCr%C3%BCm&style=flat-square&color=111111" alt="Sürüm">
+  <img src="https://img.shields.io/badge/Claude-skill-111111?style=flat-square" alt="Claude skill">
+  <img src="https://img.shields.io/badge/lisans-MIT-111111?style=flat-square" alt="MIT lisansı">
+</p>
 
-## Nasıl bir şey çıkıyor?
+---
 
-"Algoritma hakkında bir 101 hazırla" deyince şöyle bir metin yazıyor:
+HSD Carousel, verdiğiniz konuyu kaydırmalı bir Instagram gönderisine (carousel) dönüştürür. Claude konuyu araştırır, metni Türkçe yazar, tasarımı Canva hesabınızda kurar ve gönderi açıklamasını hazırlar.
 
-> **Algoritma 101**
-> Makarnayı paketin arkasına bakıp yapıyorsun ya, aslında bir algoritmayı uyguluyorsun. Peki ne demek bu?
->
-> **Algoritma, bir işi bitiren adımların listesi.**
-> Adımların sırası belli, her biri açık ve hepsi bitince ortaya bir sonuç çıkıyor.
+*A Claude skill that turns a topic into a Turkish Instagram carousel for student clubs, from research to an editable Canva design.*
 
-Devamı ve öteki örnekler [burada](plugins/hsd-carousel/skills/hsd-carousel/examples/mimari-ornek.md).
+## Nasıl çalışır?
 
-## Hangi gönderileri hazırlıyor?
-
-- **Neden böyle?** Her gün gördüğümüz bir şeyin sebebini anlatıyor.
-- **101:** Bir konuyu hiç bilmeyen birine en baştan anlatıyor.
-- **Gelen evrak:** Öğrencilik hâllerini resmî belge gibi yazıp güldürüyor.
-- **Herkesin dilinde:** O hafta herkesin konuştuğu konuyu ele alıyor.
+1. **Araştırma:** Claude konuyu araştırır, yazacağı bilgileri kaynağından doğrular.
+2. **Metin:** Konuya uyan seriyi seçer ve slaytların metnini yazar.
+3. **Denetim:** İki Python betiği metni çeviri kokan cümlelere, klişelere ve slayt sırasına karşı kontrol eder.
+4. **Tasarım:** Claude slaytları Canva'da kurar. Tasarımı sonradan elle değiştirebilirsiniz.
+5. **Teslim:** Canva bağlantısını ve gönderi açıklamasını verir. Gönderiyi siz paylaşırsınız.
 
 ## Kurulum
 
-[claude.ai](https://claude.ai) adresini bilgisayardan açın:
+**Gerekenler:** Claude hesabı ve tasarım için Canva hesabı.
+
+### claude.ai
 
 1. **Settings > Capabilities** sayfasında "Code execution and file creation" ayarını açın.
-2. **Plugins** sayfasında **Add > Add marketplace > Add from a repository** deyip `Ruchanbas/hsd-carousel` yazın.
-3. Listeden **hsd-carousel** eklentisini ekleyin.
-4. Tasarım da istiyorsanız Canva hesabınızı bağlayın.
+2. **Plugins** sayfasında **Add > Add marketplace > Add from a repository** yolunu izleyin.
+3. Depo adı olarak `Ruchanbas/hsd-carousel` yazın ve listeden **hsd-carousel** eklentisini ekleyin.
+4. Aynı sayfadan Canva hesabınızı bağlayın.
 
-Claude Code kullanıyorsanız şu komut yeter:
+### Claude Code
 
 ```
 /plugin install hsd-carousel --marketplace Ruchanbas/hsd-carousel
 ```
 
-## Nasıl kullanılır?
+## Kullanım
 
-Yeni bir sohbet açıp ne istediğinizi yazın:
+Kurulumdan sonra yeni bir sohbet açıp isteğinizi yazın.
 
-- *Algoritma hakkında bir 101 hazırla.*
-- *Bu hafta ne paylaşsak?*
-- *Şu metne bak, sence neresi olmamış?*
+| İstek | Sonuç |
+| --- | --- |
+| `Algoritma hakkında bir 101 hazırla.` | Claude metni yazar, tasarımı kurar. |
+| `Önce metni göreyim.` | Tasarıma geçmeden metin için onayınızı bekler. |
+| `Bu hafta ne paylaşalım?` | Güncel üç konu önerir. |
+| `Şu metni değerlendir.` | En önemli iki sorunu söyler, düzeltilmiş hâlini gösterir. |
 
-Claude hiçbir şeyi kendisi paylaşmaz, son hâline bakıp siz paylaşırsınız.
+## Seriler
 
-## Kendi kulübüme nasıl uyarlarım?
+Her serinin kendi anlatım sırası ve görünümü vardır. Claude konuya uyan seriyi seçer, isterseniz siz de belirtebilirsiniz.
 
-Repoyu fork'layın, [kulup.md](plugins/hsd-carousel/skills/hsd-carousel/references/kulup.md) dosyasına kulübünüzün adını ve logosunu yazın. Kurarken de `Ruchanbas` yerine kendi kullanıcı adınızı kullanın.
+| Seri | İçerik | Örnek konu |
+| --- | --- | --- |
+| **Neden böyle?** | Günlük hayatta karşılaşılan bir şeyin sebebi | Şubat neden bazen 29 çekiyor? |
+| **101** | Bir konunun temeli, hiç bilmeyenler için | Algoritma 101 |
+| **Gelen evrak** | Resmî belge biçiminde öğrenci mizahı | Ödünç kalem tutanağı |
+| **Herkesin dilinde** | O hafta gündemde olan konu | Dünya kaç gram? |
 
-## Katkıda bulunmak
+Bu dört konunun tam metinleri [`mimari-ornek.md`](plugins/hsd-carousel/skills/hsd-carousel/examples/mimari-ornek.md) dosyasındadır.
 
-Bir hata görürseniz ya da aklınıza bir fikir gelirse issue açabilir, pull request gönderebilirsiniz.
+## Kulüp ayarları
 
-HSD OSTİMTECH öğrenci kulübü için hazırlandı. Lisansı [MIT](LICENSE).
+Beceri ayar yapmadan da çalışır, Claude eksik bilgiyi sohbette sorar. Kulübünüzün bilgilerini kalıcı olarak eklemek için:
+
+1. Depoyu fork'layın.
+2. [`kulup.md`](plugins/hsd-carousel/skills/hsd-carousel/references/kulup.md) dosyasına kulübün adını, logosunu ve etiketini yazın.
+3. Kurulumda `Ruchanbas` yerine kendi GitHub kullanıcı adınızı kullanın.
+
+## Metin denetimi
+
+Betikleri kendi metinleriniz için de çalıştırabilirsiniz. Python 3 dışında bir şey kurmanız gerekmez.
+
+```bash
+cd plugins/hsd-carousel/skills/hsd-carousel/scripts
+python3 denetle.py metin.txt   # dil ve anlatım
+python3 mimari.py metin.txt    # slayt sırası
+```
+
+Metnin nasıl yazılacağı betiklerin başında anlatılır. Betikleri değiştirirseniz ikisini de `--sina` seçeneğiyle çalıştırıp testlerin geçtiğini kontrol edin.
+
+## Sık sorulan sorular
+
+**Canva olmadan kullanabilir miyim?**
+Evet. Claude bu durumda yalnızca metni ve gönderi açıklamasını hazırlar.
+
+**Claude gönderiyi kendisi paylaşır mı?**
+Hayır. Paylaşmadan önce metni ve bilgileri bir de siz kontrol edin.
+
+**Yalnızca HSD kulüpleri mi kullanabilir?**
+Hayır, her öğrenci kulübü kullanabilir. HSD kulüpleri için ayrıca hazır bir logo kuralı vardır.
+
+## Katkı
+
+Hata bildirmek ya da öneride bulunmak için issue açabilir, değişikliklerinizi pull request olarak gönderebilirsiniz.
+
+## Lisans
+
+[MIT](LICENSE). Bu proje HSD OSTİMTECH öğrenci kulübü için geliştirildi.
