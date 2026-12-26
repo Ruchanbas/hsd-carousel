@@ -9,7 +9,7 @@ Bu sırayla uygulanır.
 1. **Anlaşılırlık:** Yalnız kapağı ve 2. slaydı gören biri konuyu söyleyebilmeli.
 2. **Doluluk:** Okurun elinde anlatacak ya da yapacak bir şey kalmalı.
 3. **Doğallık:** Cümle, bir öğrencinin arkadaşına söyleyeceği biçimde olmalı.
-4. **Seri kimliği:** Başlık ve renk kapatıldığında hangi seri olduğu anlaşılmalı.
+4. **Tutarlılık:** Kulübün önceki gönderileriyle yan yana konduğunda aynı hesaba ait görünmeli.
 5. **Kulübe uygunluk:** Kulübe, kitleye ve onay kurallarına uymalı.
 6. **Tasarım:** Bir fikri, katmanı ve gerçek malzeme duygusu olmalı.
 
@@ -24,7 +24,7 @@ En sık tekrar eden hata, bir sorunu çözerken başka bir ölçütü bozmaktır
 | Tasarım düz | Bütün emek görsele gider | Metin boş kalır |
 | Cümleler çeviri gibi | Cümle ortalaması beş kelimeye iner, bağlaç kalmaz | Metin kopuk ve girişsiz olur |
 | Bilgi kuru | Kapaktan doğrudan sahneye geçilir | Konu baştan anlaşılmaz |
-| Anlatım tutuyor | Aynı iskelet dört seriye uygulanır | Seriler birbirine benzer |
+| Anlatım tutuyor | Aynı kurgu her konuya uygulanır | Gönderiler birbirine benzer |
 | Türkçe duyulmuyor | Her bölüme -miş ve "meğer" eklenir | Yeni bir yapaylık oluşur |
 | Herkese hitap etmiyor | Her bölüme ayrı slayt yazılır | Okur kitlesi bölünür |
 | Logo belirsiz | Logonun arkasına kutu konur | Logo sonradan eklenmiş görünür |
@@ -35,18 +35,18 @@ Her düzeltmeden sonra altı ölçüt yeniden uygulanır. Onaylanmış öğe de�
 
 **Tanım:** Slaydın biçimi, anlattığı bilgiyi kendisi gösterir. Okur bilgiyi yalnız okumaz, kaydırırken deneyimler.
 
-**Referans:** "Şubat neden bazen 29 çekiyor?" Sarı şerit bir takvimdir; her slaytta altı saatlik bir parça dolar, dördüncüde tam gün tamamlanır. Saatlerin birikmesi anlatılmaz, gösterilir.
+**Referans:** Konu algoritmaysa her slaytta tarifin bir adımı yapılır, son slaytta yemek hazırdır. Adımların sırayla işlediği anlatılmaz, gösterilir.
 
 | Örnek | Konunun işlevi | Görsel karşılığı |
 | --- | --- | --- |
-| 101, Algoritma | Sırayla uygulanınca sonuç verir | 101'in sıfırı üstten görünen tencere: tarif izlenir, yemek çıkar |
-| Gelen evrak, ödünç kalem | Verilen şey geri dönmez | Tutanak: kayıp kalemin tutanağı o kalemle yazılmıştır |
-| Herkesin dilinde, yeni ölçü adları | Büyüyen sayıya ad yetmez | Dev cetvel: ucu kadrajın dışına taşar |
+| Algoritma | Sırayla uygulanınca sonuç verir | Slayt slayt pişen makarna |
+| Artık yıl | Biriken saatler gün olur | Her slaytta biraz daha dolan bardak |
+| Yedekleme | Aslı gidince kopyası kalır | Birinci slaytta silinen yazının son slaytta yeniden çıkması |
 
 **Yöntem:**
 
 1. Konunun işlevi tek fiille yazılır: saklar, sayar, tahmin eder, yetişemez.
-2. Serinin sabit nesnesinin (şerit, sıfır, belge, kalabalık) bu fiili yapıp yapamadığına bakılır.
+2. Bu fiili gözle görülür biçimde yapan gündelik bir nesne aranır.
 3. Okurun bunu kaydırırken yaşayıp yaşamadığı, yoksa yalnız resmini mi gördüğü denetlenir.
 
 **Kabul koşulu:** Konu değiştirildiğinde fikir geçersiz kalmalı. Fikir için ampul, hız için roket buluş değil ikondur. Önceki sayının nesnesini değiştirmek de buluş sayılmaz. Hiçbir sayı yalnız seri sürsün diye yapılmaz.
@@ -82,14 +82,14 @@ Bu sorunlarda ilk akla gelen çözüm çoğunlukla yanlıştır. Kök neden bulu
 - **Doğru çözüm:** "Takvim yılı birkaç saat erken bitiriyor, dört yılda bir de bir gün bekleyip arayı kapatıyor."
 - **Denetim sorusu:** Cümle İngilizceye kelime kelime çevrilince iyi bir slogan oluyor mu? Oluyorsa baştan yazılır.
 
-### 4. Dört seride tek iskelet
+### 4. Her gönderide aynı iskelet
 
-- **Durum:** Bütün bölümler "birinin başına bir şey geldi" düzeniyle ilerler.
-- **Belirti:** 101 ders gibi durmaz, bütün seriler birbirine benzer.
+- **Durum:** Bütün gönderiler "birinin başına bir şey geldi" düzeniyle ilerler.
+- **Belirti:** Konular farklıdır ama gönderiler birbirine benzer.
 - **Yanlış çözüm:** Renkleri ayırmak.
-- **Kök neden:** İyi çalışan bir teknik bütün serilere uygulanmıştır.
-- **Doğru çözüm:** Her seri kendi mimarisine döndürülür (`references/mimari.md`).
-- **Denetim sorusu:** Bu teknik bu seriye mi ait, yoksa daha önce işe yaradığı için mi kullanılıyor?
+- **Kök neden:** İyi çalışan bir teknik bütün konulara uygulanmıştır.
+- **Doğru çözüm:** Kurgu konuya göre seçilir (`references/yapi.md`).
+- **Denetim sorusu:** Bu kurgu konuya mı uygun, yoksa daha önce işe yaradığı için mi kullanılıyor?
 
 ### 5. İsteğin sözüne uyup amacını kaçırma
 
@@ -144,7 +144,7 @@ Kullanıcı uzmanlığı Claude'dan bekler. Seçenek yığılmaz: tek öneri, te
 1. Yalnız kapak ve 2. slayt okunur. Gönderinin ne anlatacağı tek cümleyle yazılır. Yazılamıyorsa denetim durdurulur ve bu iki slayt düzeltilir.
 2. Metin baştan sona, birine anlatır gibi okunur. Akmayan cümleler işaretlenir.
 3. Her iç slaydın karşısına okurda ne kaldığı yazılır. Karşılığı olmayan slayt boştur.
-4. Serinin son sayısıyla yan yana konur. Aynı seri olduğu ve yeni bir şey sunduğu görülmelidir.
+4. Kulübün son gönderisiyle yan yana konur. Aynı hesaba ait olduğu ve yeni bir şey sunduğu görülmelidir.
 5. **Titiz bir editörün yapacağı en sert üç eleştiri onun ağzından,** slayt numarasıyla yazılır. Eleştiri çıkmıyorsa inceleme yetersizdir: en zayıf slayt bulunur ve oradan başlanır.
 6. Üçü de düzeltilir, altı ölçüt yeniden uygulanır. Aynı eleştiri ikinci turda da çıkıyorsa sorun cümlede değil fikirdedir, "Buluş" bölümüne dönülür.
 

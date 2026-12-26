@@ -37,11 +37,11 @@
 
 **Kaynak açılmıyorsa** aynı bilgi başka bir kurumda ya da haberin dayandığı belgede aranır, en az üç yer denenir. Yine bulunamıyorsa bilgi kanıt slaydına konmaz; bölüm doğrulanabilen gerçek bir olay üzerine kurulur. Metin gösterilirken doğrulanmamış cümle slayt numarasıyla belirtilir, doğrulanmadan Canva'ya geçilmez. Gerçek olay, uydurma örnek sayıya tercih edilir.
 
-Doğrulanmayan bilgi slayda girmez. Mizah serisinde (Gelen evrak) sayılar kurmacadır; kaynak aranmaz, gerçek kişi ve kurum adı da geçmez.
+Doğrulanmayan bilgi slayda girmez. Mizah gönderisinde sayılar kurmaca olabilir; bu durumda gerçek kişi ve kurum adı geçmez.
 
 ## Son slayt
 
-Biçimini seri belirler (`mimari.md`). Aşağıdaki kurallar yalnız soruyla biten bölümler içindir.
+Konuyu tek cümleyle toplar ve tek istekle biter. Soruyla bitiyorsa aşağıdaki kurallar geçerlidir.
 
 - Tek kelimeyle ya da tek sayıyla cevaplanan soru sorulur: "Kaçıncı alarmda kalkıyorsun?" İyi örnekler: "Sizin telefonunuz kaç maaş ediyor?", "Sizinkinde de oldu mu?"
 - "Yorumlarda buluşalım" ve "Sen ne düşünüyorsun?" kullanılmaz. Açık uçlu soru çaba ister, sayıyla cevap vermek kolaydır.
@@ -51,5 +51,5 @@ Biçimini seri belirler (`mimari.md`). Aşağıdaki kurallar yalnız soruyla bit
 - [ ] Slayt silinirse bölüm eksiliyor mu? Eksilmiyorsa slayt boştur.
 - [ ] Cümle, bir öğrencinin arkadaşına söyleyeceği kadar doğal mı?
 - [ ] Durak dışındaki iç slaytların her birinde altı parçadan en az üçü var mı?
-- [ ] Her slaydın işi `mimari.md`'deki işlerden biri mi?
+- [ ] Her slaydın tek bir işi var mı (`yapi.md`)?
 - [ ] Her sayının kaynağı kayıtlı mı?

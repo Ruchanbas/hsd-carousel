@@ -24,7 +24,7 @@ Dört kelime ve altındaki cümlelerin oranı %70'e yaklaştığında ve bağlay
 3. **Noktayla kesmek.** "Üçü verildi. Biri döndü." Bağlanır: "Üçü verildi, biri geri döndü; o da başkasınınmış."
 4. **Soyut özneye iş yaptırmak.** "Fark mevsimi kaydırır." İşi yapan ya da yaşayan bulunur: okur, takvimi hazırlayan, kalemi isteyen.
 5. **Sözlük tanımı.** "Algoritma, ... adımlar bütünüdür." Tanım çıkarılır, okurun yaptığı iş anlatılır.
-6. **Öznesi belirsiz edilgen.** "Saatler toplanıp eklenir." Kimin eklediği belirtilir. Gelen evrak'ın resmî mizahı dışında gönderi cümlesi etken yazılır.
+6. **Öznesi belirsiz edilgen.** "Saatler toplanıp eklenir." Kimin eklediği belirtilir. Gönderi cümlesi etken yazılır.
 7. **Her cümlede özne.** Fiil kişiyi zaten belirtir. "Sen takvime bakarsan" yerine "Takvime bakarsan".
 
 ## Türkçenin anlatım olanakları

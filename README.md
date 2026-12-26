@@ -19,8 +19,8 @@ HSD Carousel, verdiğiniz konuyu kaydırmalı bir Instagram gönderisine (carous
 ## Nasıl çalışır?
 
 1. **Araştırma:** Claude konuyu araştırır, yazacağı bilgileri kaynağından doğrular.
-2. **Metin:** Konuya uyan seriyi seçer ve slaytların metnini yazar.
-3. **Denetim:** Metni iki Python betiğiyle kontrol eder. Betikler çeviri kokan cümleleri, klişeleri ve slayt sırasındaki hataları bulur.
+2. **Metin:** Slaytların sırasını konuya göre kurar ve metni yazar.
+3. **Denetim:** Metni bir Python betiğiyle kontrol eder. Betik çeviri kokan cümleleri, kopuk anlatımı ve klişeleri bulur.
 4. **Tasarım:** Claude slaytları Canva'da kurar. Tasarımı sonradan elle değiştirebilirsiniz.
 5. **Teslim:** Canva bağlantısını ve gönderi açıklamasını verir. Gönderiyi siz paylaşırsınız.
 
@@ -47,43 +47,33 @@ Kurulumdan sonra yeni bir sohbet açıp isteğinizi yazın.
 
 | İstek | Sonuç |
 | --- | --- |
-| `Algoritma hakkında bir 101 hazırla.` | Claude metni yazar, tasarımı kurar. |
+| `Algoritmayı anlatan bir gönderi hazırla.` | Claude metni yazar, tasarımı kurar. |
 | `Önce metni göreyim.` | Tasarıma geçmeden metin için onayınızı bekler. |
 | `Bu hafta ne paylaşalım?` | Güncel üç konu önerir. |
 | `Şu metni değerlendir.` | En önemli iki sorunu söyler, düzeltilmiş hâlini gösterir. |
 
-## Seriler
+## Örnekler
 
-Her serinin kendi anlatım sırası ve görünümü vardır. Claude konuya uyan seriyi seçer, isterseniz siz de belirtebilirsiniz.
-
-| Seri | İçerik | Örnek konu |
-| --- | --- | --- |
-| **Neden böyle?** | Günlük hayatta karşılaşılan bir şeyin sebebi | Şubat neden bazen 29 çekiyor? |
-| **101** | Bir konunun temeli, hiç bilmeyenler için | Algoritma 101 |
-| **Gelen evrak** | Resmî belge biçiminde öğrenci mizahı | Ödünç kalem tutanağı |
-| **Herkesin dilinde** | O hafta gündemde olan konu | Dünya kaç gram? |
-
-Bu dört konunun tam metinleri [`mimari-ornek.md`](plugins/hsd-carousel/skills/hsd-carousel/examples/mimari-ornek.md) dosyasındadır.
+[`ornek-metinler.md`](plugins/hsd-carousel/skills/hsd-carousel/examples/ornek-metinler.md) dosyasında baştan sona yazılmış iki gönderi metni vardır. [`ornekler.md`](plugins/hsd-carousel/skills/hsd-carousel/examples/ornekler.md) dosyası, bir cümlenin ilk hâli ile düzeltilmiş hâlini yan yana gösterir.
 
 ## Kulüp ayarları
 
 Beceri ayar yapmadan da çalışır, Claude eksik bilgiyi sohbette sorar. Kulübünüzün bilgilerini kalıcı olarak eklemek için:
 
 1. Depoyu fork'layın.
-2. [`kulup.md`](plugins/hsd-carousel/skills/hsd-carousel/references/kulup.md) dosyasına kulübün adını, logosunu ve etiketini yazın.
+2. [`kulup.md`](plugins/hsd-carousel/skills/hsd-carousel/references/kulup.md) dosyasına kulübün adını, logosunu, renklerini ve varsa düzenli serilerini yazın.
 3. Kurulumda `Ruchanbas` yerine kendi GitHub kullanıcı adınızı kullanın.
 
 ## Metin denetimi
 
-Betikleri kendi metinleriniz için de çalıştırabilirsiniz. Python 3 dışında bir şey kurmanız gerekmez.
+Betiği kendi metinleriniz için de çalıştırabilirsiniz. Python 3 dışında bir şey kurmanız gerekmez.
 
 ```bash
 cd plugins/hsd-carousel/skills/hsd-carousel/scripts
-python3 denetle.py metin.txt   # dil ve anlatım
-python3 mimari.py metin.txt    # slayt sırası
+python3 denetle.py metin.txt
 ```
 
-Metni hangi düzende yazacağınızı betiklerin ilk satırlarında bulabilirsiniz. Betikleri değiştirirseniz ikisini de `--sina` seçeneğiyle çalıştırıp testlerin geçtiğini kontrol edin.
+Slaytların arasında boş satır bırakın, her slaydın ilk satırına başlığını yazın. Betiği değiştirirseniz `--sina` seçeneğiyle çalıştırıp testlerin geçtiğini kontrol edin.
 
 ## Sık sorulan sorular
 
@@ -102,4 +92,4 @@ Hata bildirmek ya da öneride bulunmak için issue açabilir, değişikliklerini
 
 ## Lisans
 
-[MIT](LICENSE). Bu proje HSD OSTİMTECH öğrenci kulübü için geliştirildi.
+[MIT](LICENSE). Bu proje, HSD OSTİMTECH öğrenci kulübünün Instagram çalışmalarından doğdu.

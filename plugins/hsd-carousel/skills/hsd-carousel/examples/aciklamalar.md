@@ -12,7 +12,7 @@ Slayt konuyu anlatır, açıklama ayrıntıyı ve kaynağı verir. Düzen sabitt
 
 "Şok olacaksınız", "kaydetmeyi unutma" ve "arkadaşını etiketle" kullanılmaz.
 
-## Neden böyle?, artık yıl
+## Artık yıl
 
 29 Şubat 2000'de doğan biri, 24 yaşına girdiği gün takvimde kendi gününü daha altıncı kez gördü.
 
@@ -22,9 +22,9 @@ Artık yıl dört yılda bir geliyor, ama yıl 100'e bölünüyorsa 400'e de bö
 
 Kaynak: Gregoryen takvim reformu, 1582
 
-#kulüpadı #NedenBöyle #artıkyıl
+#kulüpadı #artıkyıl
 
-## 101, Algoritma
+## Algoritma
 
 Evdeki “göz kararı” tarif bilgisayarda çalışmaz, çünkü bilgisayarın gözü de yok, kararı da.
 
@@ -32,19 +32,9 @@ Makarna yalnız örnek, süreyi paketin arkasından al.
 
 Sırasını hiç bozmadığın iş hangisi?
 
-#kulüpadı #101serisi #algoritma
+#kulüpadı #algoritma
 
-## Gelen evrak, ödünç kalem
-
-Bu tutanak, ödünç alınan bir kalemle yazıldı.
-
-Olay kurmaca, gerçek bir kişi ya da sınıf yok.
-
-Çantanda şu an kaç yabancı kalem var?
-
-#kulüpadı #GelenEvrak #kalem
-
-## Herkesin dilinde, yeni ölçü adları
+## Yeni ölçü adları
 
 Küçük sayılar da unutulmadı: aynı gün ronto ile quecto da listeye girdi.
 
@@ -54,4 +44,4 @@ Senin evde hangi eski ölçü yaşıyor?
 
 Kaynak: BIPM ve NPL duyuruları 2022; 3516 sayılı Ölçüler ve Ayar Kanunu
 
-#kulüpadı #HerkesinDilinde #ölçü
+#kulüpadı #ölçü

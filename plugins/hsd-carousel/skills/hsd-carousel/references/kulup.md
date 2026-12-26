@@ -31,18 +31,29 @@ Kulübünüz bir Huawei Student Developers (HSD) kulübüyse Claude bu kurallara
 - Huawei'nin şirket logosunu, yukarıda yazdığınız kişi ya da birim onay vermeden eklemez, çünkü gönderi şirketten çıkmış gibi görünür.
 - Logonun ölçüleri `yerlesim.md` dosyasında yazıyor.
 
+## Görünüm
+
+| Alan | Değer |
+| --- | --- |
+| Zemin rengi ya da malzemesi | |
+| Yazı rengi | |
+| Vurgu rengi | |
+| Yazı tipleri (boşsa Archivo Black ve IBM Plex Mono) | |
+
+## Seriler (isteğe bağlı)
+
+Düzenli paylaştığınız seriler varsa buraya yazın, Claude yeni gönderiyi serinin düzenine göre hazırlar. Yeni bir seriyi nasıl kuracağınız `yapi.md` dosyasında yazıyor.
+
+| Serinin adı | Ne anlatıyor? | Her sayıda aynı kalan | Slaytların sırası | Örnek alınacak Canva tasarımı |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
 ## Canva (isteğe bağlı)
 
 | Alan | Değer |
 | --- | --- |
-| Serilerin klasörü | |
-| Neden böyle?: örnek alınacak sayılar | |
-| 101: örnek alınacak sayılar | |
-| Gelen evrak: örnek alınacak sayılar | |
-| Herkesin dilinde: örnek alınacak sayılar | |
-| Hazır görseller (sarı şerit, boş raf, kapak sahnesi) | |
-
-İlk gönderide burası boş kalır, Claude görünümü `SKILL.md` içindeki "Seriler" tablosuna ve `yerlesim.md` ölçülerine bakıp kurar. Gönderi bitince kodunu buraya yazarsanız sonrakini ona benzetir.
+| Gönderilerin klasörü | |
+| Örnek alınacak tasarımlar | |
 
 ## Yerel kaynaklar
 

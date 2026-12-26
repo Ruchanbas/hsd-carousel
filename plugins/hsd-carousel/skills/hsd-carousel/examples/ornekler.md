@@ -2,9 +2,9 @@
 
 > Tablolardaki metinler gönderi metnidir; günlük dil ve mizah yayının dilidir. Metinlerin dışındaki açıklamalar kuraldır.
 
-Taslak sütunu sık yapılan hataları göstermek için yazılmıştır. Yeni metin yazılmadan önce ses tonunu yakalamak için birkaç satır okunur. Tam bölümler `examples/mimari-ornek.md` dosyasındadır.
+Taslak sütunu sık yapılan hataları göstermek için yazılmıştır. Yeni metin yazılmadan önce ses tonunu yakalamak için birkaç satır okunur. Tam bölümler `examples/ornek-metinler.md` dosyasındadır.
 
-## Neden böyle?
+## Artık yıl
 
 | Taslak | Düzeltilmiş |
 | --- | --- |
@@ -15,7 +15,7 @@ Taslak sütunu sık yapılan hataları göstermek için yazılmıştır. Yeni me
 
 Değişiklik: Terim başlıkları tam cümleye döndü, kısa cümleler bağlandı, soyut sonuç yerine okurun göreceği bir şey geldi.
 
-## 101
+## Algoritma
 
 | Taslak | Düzeltilmiş |
 | --- | --- |
@@ -25,19 +25,7 @@ Değişiklik: Terim başlıkları tam cümleye döndü, kısa cümleler bağland
 
 Değişiklik: Tanım kısaldı, soyut kural mutfaktaki bir ana bağlandı.
 
-## Gelen evrak: büyük sayı korunur, altındaki cümle bağlanır
-
-Dev sayı ya da tek söz belgenin kendi dilidir, burada ad başlık serbesttir. Sonuna nokta konmaz. Mizahı alttaki cümle taşır.
-
-| Büyük | Taslak | Düzeltilmiş |
-| --- | --- | --- |
-| 1 kalem | Ödünç alındı. Geri gelmedi. | “Bir saniye alabilir miyim” denilerek istenmiş, dönem sonuna kadar geri verilmemiştir. |
-| 1 kişi | Tanık yalan söyledi. | İfadesinde kalemi çoktan geri verdiğini söylemiş, bunu tutanağa aynı kalemle yazmıştır. |
-| 3 kalem | Şikâyetçi de suçlu çıktı. | Aramada şikâyetçinin çantasından üç yabancı kalem çıkmış, dosya sessizce kapatılmıştır. |
-
-Resmî edilgen bu seride serbesttir. Mizah, resmî dilin sıradan bir aksaklığı ciddiyetle anlatmasından doğar. Vurucu söz her zaman sondadır.
-
-## Herkesin dilinde
+## Yeni ölçü adları
 
 | Taslak | Düzeltilmiş |
 | --- | --- |

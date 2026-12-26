@@ -14,14 +14,7 @@ Bu dosya `hikaye.md`, `ustalar.md` ve `gazetecilik.md` ile çelişirse **bu dosy
 | **Gelişme** | Ortadakiler | Slayt başına tek fikir. Her slayt bir öncekinin bıraktığı yerden başlar | böylece, üstelik, bu yüzden, en sık hata da buradan... |
 | **Sonuç** | Son slayt | Cevap tek cümleyle toplanır, okurun işine yarayacak bilgi verilir, tek istekle bitirilir | "Kısacası...", "Peki biz ne yapalım?", "Kaydet, lazım olur." |
 
-Seri değişince gelişmenin içi değişir (`mimari.md`), giriş ve sonuç hepsinde vardır.
-
-| Seri | Giriş | Sonuç |
-| --- | --- | --- |
-| Neden böyle? | Soru, sonra sorunun göründüğü küçük örnek | Kısacası + cevap + "takılan arkadaşına gönder" |
-| 101 | Tanıdık durum ve "peki ne demek bu?", sonra NEDİR | Kısacası + üç parça + sıradaki üç kelime |
-| Gelen evrak | Belgenin ne olduğunu söyleyen tek satır | Toplam ya da karar + okura kısa bir soru veya istek |
-| Herkesin dilinde | Herkesin sorduğu soru, sonra haberin kendisi | Kısacası + bir kelimeyle cevaplanan soru |
+Gelişmenin içi konuya göre değişir (`yapi.md`), giriş ve sonuç her gönderide vardır.
 
 **Sınama:** Kapağı ve 2. slaydı okuyan biri "bu gönderi şunu anlatacak" diyebiliyor mu? 2. slayt kapağı görmeyen birine de bir şey söylüyor mu? (Instagram, kaydırmayan kullanıcıya gönderiyi 2. slayttan yeniden gösterebilir.)
 
@@ -32,7 +25,7 @@ Anlatıcı, konuyu yeni öğrenmiş ve arkadaşına anlatan biridir. Hoca, haber
 - **Tam cümle kurulur.** Gövdede cümle ortalaması 7-14 kelimedir. Altı kelimenin altındaki cümleler peş peşe gelmez.
 - **Cümleler bağlanır:** çünkü, yani, ama, ise, üstelik, bu yüzden, -ince, -ken. Ölçü, sesli okurken doğal gelen kadarıdır.
 - **Başlık bilgi verir, bilmece olmaz.** "Biri eksik, öbürü fazla" yanlış, "Bir yıl tam 365 gün sürmüyor" doğru. Gövdesi silindiğinde de anlaşılmalıdır.
-- Okura "sen" diye seslenilir (Gelen evrak'ın belge alanları hariç), gerektiğinde "biz" de kullanılır ("hepimiz dört yılda bir diye biliyoruz ama").
+- Okura "sen" diye seslenilir, gerektiğinde "biz" de kullanılır ("hepimiz dört yılda bir diye biliyoruz ama").
 - Edebî imge, özlü söz ve gizem kullanılmaz. Terim söylenir, hemen yanında ne olduğu açıklanır.
 - Metin yazıldıktan sonra ekrana bakmadan birine anlatır gibi söylenir ve söylendiği biçimiyle yeniden yazılır.
 
@@ -42,11 +35,11 @@ Anlatıcı, konuyu yeni öğrenmiş ve arkadaşına anlatan biridir. Hoca, haber
 | --- | --- | --- |
 | Karusel rehberleri (Türkçe ve İngilizce on kadar kaynak, hepsi aynı sıra) | Dikkat çeken giriş, bağlam, slayt başına tek değer, özet, tek çağrı | Yukarıdaki tablo |
 | Barış Özcan, "YouTube için nasıl video hazırlıyorum?" | Bağlamla başlar, izleyicinin merakını söyler, ne göstereceğini vaat eder. Önce izleyicinin aklındaki soruları yazar. Metni okumaz, konuşma diline çevirip anlatır | Soru zinciri, sesli anlatma |
-| Bilim Çocuk, bulut bilişim | Dolan bellekten girer, konunun adını dördüncü cümlede söyler, sonra tanım, karşılaştırma, benzetme, parçalar gelir | 101'in sırası |
+| Bilim Çocuk, bulut bilişim | Dolan bellekten girer, konunun adını dördüncü cümlede söyler, sonra tanım, karşılaştırma, benzetme, parçalar gelir | Tanıdık durumdan tanıma geçiş |
 | Bilim Genç, "Modemden cihazlara..." | Tanıdık benzetme, sonra "Peki bu bilgiler bize nasıl ulaşır?" | Girişten gelişmeye geçiş |
-| Webtekno | "Siz de her gün..." diye başlar, "Peki bunun sebebi ne?" diye geçer, okurun asıl sorununa çözümle biter | Herkesin dilinde'nin girişi ve BİZE NE slaydı |
+| Webtekno | "Siz de her gün..." diye başlar, "Peki bunun sebebi ne?" diye geçer, okurun asıl sorununa çözümle biter | Giriş ve konuyu okura bağlayan slayt |
 | Ann Handley, *Everybody Writes* | Okurun konuyu bilmediğini varsayar ama okuru küçümsemez | Terimin yanına açıklaması |
-| Rachel Karten, Link in Bio | Tanıdık bir biçimin içine kendi mesajını koyar, zayıf fikri yazıp beş turda iyileştirir | Resmî belge, ders levhası |
+| Rachel Karten, Link in Bio | Tanıdık bir biçimin içine kendi mesajını koyar, zayıf fikri yazıp beş turda iyileştirir | Tarif, liste, takvim |
 
 ## Çalışma yöntemi
 

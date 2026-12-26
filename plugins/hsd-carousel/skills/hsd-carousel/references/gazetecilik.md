@@ -8,7 +8,7 @@ Anlatım teknikleri bölümün ortasını kurar: sahne, engel, dönüş. Gazetec
 
 Bu nedenle üç adım uygulanır:
 
-1. **Yerel karşılık.** Konunun kulübün bölgesindeki, kampüsteki ya da Türkiye'deki karşılığı aranır. Ayrı slayt açılmaz, serinin işlerinden birine yerleştirilir: Neden böyle?'de DENE ya da TERSİ, 101'de NEREDE, Herkesin dilinde'de BİZE NE. Bulunamazsa zorlanmaz.
+1. **Yerel karşılık.** Konunun kulübün bölgesindeki, kampüsteki ya da Türkiye'deki karşılığı aranır. Ayrı slayt açılmaz, konunun okura bağlandığı slayda yerleştirilir. Bulunamazsa zorlanmaz.
 2. **Yayın sebebi.** Her bölümün bir yayın sebebi olur: yıldönümü, final haftası, haber.
 3. **Takip.** Son slaydın sorusuna gelen en iyi cevap (izinle) sonraki bölümün açıklamasına ya da yerel karşılığın bulunduğu slayda girer.
 
@@ -56,18 +56,18 @@ Ardından bölümün konusu tek kelimeyle yazılır. (Artık yıl: birikmek. Öl
 | Araç | Ne işe yarar | Örnek |
 | --- | --- | --- |
 | 5N1K ve "sonuç ne?" sorusu | Boşluk bırakmaz | İlk sahnede yer, yıl, kişi: Fransa, 2022 |
-| Konuyu baştan söylemek (nut graf) | Okur ne okuduğunu bilir | 101'de NEDİR, diğerlerinde kapağın alt yazısı |
+| Konuyu baştan söylemek (nut graf) | Okur ne okuduğunu bilir | Kapağın alt yazısı ya da ikinci slayt |
 | Soyutlama merdiveni | Somutla başlar, anlama çıkar, yine somuta iner. Ortada kalan anlatım belirsizdir | Makarna tarifi (alt), algoritma (üst), ilk yazacağın kod (alt) |
 | Ayrıntıyı dağıtmak | En iyi ayrıntı yalnız başta durmaz, ortaya da konur | Hesap slaydındaki 11 dakika |
 | Tek ana soru | Bütün bölüm bir soruya cevap arar | O fazladan gün nereden geliyor? |
 | Önceden ipucu vermek | Sonda dönecek ipucu başta geçer | "Bir saniye alabilir miyim" |
 | Yan yana koymak | Zıtlar birbirini anlatır | Tarifteki "biraz", bilgisayarın istediği gram |
 | Kalıbı kurup bozmak | Üç kez aynı, dördüncüde başka | Üç yıl 28, dördüncüde 29 |
-| Ölçülü ton | Ağır konuda ses alçalır | Kısa ve sade tek cümle. Mizahta tersi: resmî tutanak |
+| Ölçülü ton | Ağır konuda ses alçalır | Kısa ve sade tek cümle |
 | Kamera mesafesi | Uzak, orta, yakın plan değişir | Önce takvimin tamamı, sonra tek yaprak |
 | Alıntı seçimi | Tırnağa yalnız başka türlü söylenemeyecek söz girer | Tanığın kendi ağzından tek cümlesi |
 | Kişiyi tanıtmak | Kişi ilk geçtiğinde işi de söylenir | Ölçü bilimci Richard Brown |
-| Çember kapanış | Baştaki kişiye ya da nesneye dönülür | Kapaktaki kalem, karardaki kalem |
+| Çember kapanış | Baştaki kişiye ya da nesneye dönülür | Kapaktaki tarif, son slayttaki yemek |
 | Sayıyı somutlamak | Büyük sayı bir ölçüyle gelir | Yüz yılda 24 gün, yani neredeyse bir ay |
 
 ## Kaynak gösterme

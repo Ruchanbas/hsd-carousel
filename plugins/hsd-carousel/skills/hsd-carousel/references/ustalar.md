@@ -21,7 +21,7 @@ Belirleyici olan ortalama değil sapmadır. Ömer Seyfettin'de ortalama 6 kelime
 3. Bütün cümleler aynı boydadır.
 4. Her başlık noktalı bir yargıdır. Arada soru, birinin sözü ve sayı içeren başlık da bulunmalıdır.
 5. Her bölüm soruyla biter. Bölümler şaka, söz ve görüntüyle de kapatılır.
-6. Dört seri tek iskeletle yazılır. Her birinin mimarisi ayrıdır, `mimari.md`.
+6. Bütün gönderiler tek iskeletle yazılır. Kurgu konuya göre değişir, `yapi.md`.
 7. Olayların hepsi uzakta geçer, okurun bildiği tek yer adı yoktur.
 
 Sınama: `python3 denetle.py bolum1.txt bolum2.txt ...` bölümleri birlikte de denetler.
@@ -40,7 +40,7 @@ Her bölümde farklı biri seçilir.
 
 ## Yöntemler ve kullanımı
 
-**Cahit Arf, "Makine Düşünebilir mi ve Nasıl Düşünebilir?"** Erzurum'da halka verilen konferans, 1959'da basıldı. Zor soruyu herkesin evindeki eşyayla açar: çalar saat, sonra otomatik telefon, sonra tavuk ile tavşan bilmecesi. Tanımla başlamaz, tanıma eşyadan varır. 101 serisi için temel örnektir. *Kural:* Terim açıklanmadan önce okurun evinden bir eşya bulunur ve o eşya cümlede iş yapar.
+**Cahit Arf, "Makine Düşünebilir mi ve Nasıl Düşünebilir?"** Erzurum'da halka verilen konferans, 1959'da basıldı. Zor soruyu herkesin evindeki eşyayla açar: çalar saat, sonra otomatik telefon, sonra tavuk ile tavşan bilmecesi. Tanımla başlamaz, tanıma eşyadan varır. *Kural:* Terim açıklanmadan önce okurun evinden bir eşya bulunur ve o eşya cümlede iş yapar.
 
 **Ömer Seyfettin.** Kısa cümle, bol konuşma, geçmiş zaman -di. Uzun cümleyi seyrek ama yerinde kullanır. *Kural:* Bölümde en az bir slaydın gövdesi tek uzun cümledir (on dört kelime ve üstü), peşinden kısa cümle gelir.
 
@@ -50,7 +50,7 @@ Her bölümde farklı biri seçilir.
 
 **Yaşar Kemal, röportajlar.** Yazacağı insanın yanında aylarca kalır, sokağın sözünü olduğu gibi alır. *Kural:* Görüşmeden gelen söz düzeltilip kitap diline çevrilmez. Söz yoksa uydurulmaz.
 
-**Haldun Taner.** Yalın ve açık yazmayı okura karşı nezaket sayar, eleştiriyi eşyanın, hayvanın, mekânın ağzından yapar. *Kural:* Gelen evrak'ta kusur insana değil dosyaya, cihaza, sisteme söyletilir.
+**Haldun Taner.** Yalın ve açık yazmayı okura karşı nezaket sayar, eleştiriyi eşyanın, hayvanın, mekânın ağzından yapar. *Kural:* Mizahta kusur insana değil dosyaya, cihaza, sisteme söyletilir.
 
 **Ahmet Rasim.** Şehri sohbet eder gibi anlatır, küçük şeyi yakından görür. *Kural:* Gündelik söz korunur: millet, elin kalemi, helal olsun. Bölümde bir iki tane yeterlidir, fazlası yapaydır.
 
