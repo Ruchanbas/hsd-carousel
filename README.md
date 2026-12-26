@@ -35,6 +35,8 @@ HSD Carousel, verdiğiniz konuyu kaydırmalı bir Instagram gönderisine (carous
 3. Depo adı olarak `Ruchanbas/hsd-carousel` yazın ve listeden **hsd-carousel** eklentisini ekleyin.
 4. Aynı sayfadan Canva hesabınızı bağlayın.
 
+Depo eklemek yerine dosyayla kurmak isterseniz [`hsd-carousel.skill`](hsd-carousel.skill) dosyasını indirip **Plugins > Add > Upload plugin** yolundan yükleyin. **Code > Download ZIP** ile inen dosya bütün depoyu içerir, Claude'a yüklenmez.
+
 ### Claude Code
 
 ```
