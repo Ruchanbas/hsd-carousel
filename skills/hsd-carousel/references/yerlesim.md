@@ -16,6 +16,19 @@
 - Gövde yazısı ile görsel üst üste binmez. Yer yetmiyorsa cümleyi kesmek yerine başlığı küçült.
 - Yazı, anlattığı nesnenin hemen yanında ya da altında durur.
 
+## Yazı ve sahne ölçüleri
+
+| Öğe | Kapak | İç slayt |
+| --- | --- | --- |
+| Başlık | 116 ile 200 punto, y 124'ten başlar | 66 ile 98 punto, y 132 ile 176 arasından başlar |
+| Gövde | 38 punto, en çok üç satır | 34 ile 38 punto, en çok dört satır |
+| Sahne | Bütün sayfa, nesne y 480 ile 1080 arasında | Bütün sayfa, nesne y 380 ile 950 arasında |
+| Gövdenin yeri | Nesnenin altı ya da yanındaki boşluk | Nesnenin altı, son satır y 1186'da biter |
+
+- Fotoğraf her slaytta sayfayı kenardan kenara kaplar. Sayfanın ortasına çerçeveli resim koyma.
+- Kart 12 piksel kaymış yüzde 30 koyu gölgeyle zeminden ayrılır. Gölgenin yönünü fotoğraftan al.
+- Etiket ve numara dairesi 58 ile 76 piksel, anlattığı nesnenin üst kenarına dokunur.
+
 ## Logo
 
 - Logo görseli 440 x 154 pikselse left 320, top 1184. Başka ölçüdeki logoda görünen işaret sayfanın üçte biri kadar olur.

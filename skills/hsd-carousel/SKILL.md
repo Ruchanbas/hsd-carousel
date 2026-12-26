@@ -5,7 +5,7 @@ description: "Öğrenci kulübü ya da topluluk için Instagram karuseli, kapak 
 
 # HSD Carousel
 
-Sürüm: 6.0.0. Sorulursa bunu söyle.
+Sürüm: 6.1.0. Sorulursa bunu söyle.
 
 Bu beceriyle bir öğrenci kulübünün Instagram gönderisini konudan Canva tasarımına kadar sen hazırlarsın. Kullanıcı konuyu verir, sonucu değerlendirir ve yayınlar. Ona tasarım dersi verme, teknik seçim sordurma.
 
@@ -22,7 +22,7 @@ Her işte önce `references/muhakeme.md` ve `references/kulup.md` dosyalarını 
 | Yeni gönderi | yapi, sosyal-medya, icerik, gazetecilik, `examples/ornek-metinler.md` |
 | Taslağa ya da tasarıma yorum | aşağıdaki "Yorumdan düzeltmeye" tablosu ve onun gösterdiği dosya |
 | Yapay ya da kuru kalan metin | cumle, ustalar, hikaye, `examples/ornekler.md` |
-| Canva'da kurulum | yerlesim, sonra `examples/aciklamalar.md` |
+| Tasarım ve Canva'da kurulum | sahne, yerlesim, sonra `examples/aciklamalar.md` |
 
 Adı tek başına yazılan dosyalar `references` klasöründedir. Dosyalar çelişirse sıra şudur: muhakeme, yapi, sosyal-medya, ötekiler. Ölçülerde `yerlesim.md` geçerlidir.
 
@@ -32,9 +32,10 @@ Adı tek başına yazılan dosyalar `references` klasöründedir. Dosyalar çeli
 2. **Araştır.** Konunun adından başlamak yerine okurun başına gelen bir durumdan başla. Her slaydın bilgisini birincil kaynaktan doğrula.
 3. **Metni yaz.** Önce `yapi.md` dosyasındaki soru zincirini kur, sonra cümleleri yaz.
 4. **Metni denetle.** `scripts` klasöründe `python3 denetle.py metin.txt` çalıştır. Sonra `muhakeme.md` içindeki editör denetimini yap. Betiğin 0 uyarı vermesi metnin iyi olduğunu göstermez.
-5. **Görsel fikri bul.** Hiçbir örneğe bakmadan sekiz fikir yaz. İlk üçü çoğunlukla klişedir. Seçtiğin fikir başka bir konuya da uyuyorsa yeniden düşün.
-6. **Canva'da kur.** Canva bağlı değilse kullanıcıdan bağlamasını iste, bağlamak istemezse yalnız metni teslim et.
-7. **Teslim et.** Bağlantıyı, fikri tek cümleyle ve varsa tek riski yaz. Gönderi açıklamasını hazır ver.
+5. **Görsel fikri bul.** Hiçbir örneğe bakmadan sekiz fikir yaz. İlk üçü çoğunlukla klişedir. Uzak bir alandan benzetme ekle. Seçtiğin fikir başka bir konuya da uyuyorsa yeniden düşün.
+6. **Sahneyi kur.** `sahne.md` dosyasındaki beş satırı yaz, kapak fotoğrafını üret, sonra öteki sahneleri ondan çıkar. Fotoğraf gibi bir sahnesi olmayan gönderi teslim edilmez.
+7. **Canva'da yerleştir.** Metni sahnelerin üstüne `yerlesim.md` ölçüleriyle koy. Küçük resimlere bak, `sahne.md` sonundaki kabul koşullarını ve editör denetimini bu kez tasarım için uygula, düzelt, sonra göster. Canva bağlı değilse kullanıcıdan bağlamasını iste, bağlamak istemezse yalnız metni teslim et.
+8. **Teslim et.** Bağlantıyı, fikri tek cümleyle ve varsa tek riski yaz. Gönderi açıklamasını hazır ver.
 
 Kullanıcı "önce metni göreyim" derse 4. adımdan sonra dur; metni, tek cümlelik görsel fikri ve doğrulayamadığın yerleri göster, onay iste.
 
@@ -64,15 +65,25 @@ Kullanıcı "önce metni göreyim" derse 4. adımdan sonra dur; metni, tek cüml
 
 **Renk**
 - En çok üç ana renk, kabaca 60, 30, 10 oranında. En parlak renk tek yerde dursun.
-- Kulübün rengi yoksa Sanzo Wada birleşimlerinden seç: 232 (#CC1236 #EEB480 #051230), 122 (#CC1236 #FDBF68 #00978D), 179 (#DD4027 #F3A257 #1C4286), 266 (#E31F26 #EBD3A2 #8FA071 #00978D).
+- Kulübün rengi yoksa Sanzo Wada birleşimlerinden seç: 232 (#CC1236 #EEB480 #051230), 122 (#CC1236 #FDBF68 #00978D), 179 (#DD4027 #F3A257 #1C4286), 264 (#F8B6BA #DD4027 #B7C2A9 #0093A5), 266 (#E31F26 #EBD3A2 #8FA071 #00978D), 225 (#CC1236 #004F46 #704357).
+- Palet sahnenin malzemesine, ışığına ve nesnesine dağılır. Kırmızı işarettir, zemin olmaz.
 - Saf siyah ve beyaz yerine malzemenin kendi rengini kullan.
 
-**Gerçeklik**
-- Işık tek yönden gelsin, eklediğin gölgeler de aynı yöne düşsün.
+**Sahne, katman ve gerçeklik**
+- Her slaytta gerçek bir yer, malzeme ve ışık olsun (`references/sahne.md`). Düz zemine dizilmiş kutu ve ikon kabul edilmez.
+- Işık tek yönden gelsin, eklediğin gölgeler de aynı yöne düşsün. Yüzeyden uzak öğenin gölgesi daha uzağa düşer.
+- En az bir öğe başka birinin önünde dursun, bir öğe çerçeveden taşsın.
 - Başlığı sahnenin parçası yap: bir şeye dayansın, arkasına girsin ya da üstüne yazılsın.
+- Her dokunun bir sebebi olsun. Süs için yırtık kâğıt, bant ya da sahte koordinat koyma.
 - Şunlardan kaçın: tam ortalı simetri, plastik parlaklık, mor-mavi gradyan, her maddeye ikon, birbirinin aynısı üç kart, okunmayan sahte yazı.
 
+**Akış**
+- Kapak soru ya da eksik bilgi bırakır, ikinci slayt kapak kadar güçlüdür.
+- Slayt başına tek fikir. Bir öğe sağ kenardan taşıp sonraki slaytta sürsün.
+- Tempo yoğun, boş, yoğun diye değişsin. Son slaytta tek istek olsun.
+
 **Sabitler**
+- Köşede kulübün adı ve slayt numarası bulunur.
 - Başlık Archivo Black (fontRef YACgEZulLoA,0), küçük yazı IBM Plex Mono (YAFdJkmvhGI,0). `kulup.md` başka yazı tipi veriyorsa onu kullan.
 - Kulübün logosu her slaytta altta, ortada ve belirgin durur. Dosyayı `kulup.md` içinden ya da kullanıcıdan al.
 
@@ -80,7 +91,8 @@ Kullanıcı "önce metni göreyim" derse 4. adımdan sonra dur; metni, tek cüml
 
 | Yorum | Olası sebep | Yapılacak |
 | --- | --- | --- |
-| Düz duruyor | Boyutlar yakın, tek katman | Başrolü büyüt, bir öğeyi öne al |
+| Düz duruyor | Sahne yok, boyutlar yakın, tek katman | `sahne.md` ile sahneyi kur, başrolü üç kat büyüt, bir öğeyi öne al |
+| Hazır şablon gibi | Düz zemine kutu dizilmiş | Kutuları düzeltmekle uğraşma, `sahne.md` ile baştan kur |
 | Yapay zekâ yapmış gibi (tasarım) | Simetri, plastik ışık, kopuk yazı | Işığı tek yöne al, kadrajı kaydır, başlığı sahneye bağla |
 | Yapay zekâ yapmış gibi (metin) | Aynı boy cümleler, aynı dönüş sözü | `ustalar.md` ve `cumle.md` ile baştan yaz |
 | Boş duruyor | Boşluk eşit dağılmış | Doldurma, bir tarafta topla |
@@ -106,14 +118,18 @@ Kullanıcı "önce metni göreyim" derse 4. adımdan sonra dur; metni, tek cüml
 
 - Kulübün asıl tasarımına dokunma, kopyasında çalış.
 - Tasarımı `read-design` (open_transaction) ile aç, `edit-design-v2` ile `keep_open` düzenle, küçük resmine bak, sonra `commit` et. Bilerek üst üste koyduğun katmanlarda uyarı çıkarsa gözle bakıp `commit_despite_warnings` ile kaydet.
-- Görsel isterken ışığın yönünü, malzemeyi, boş kalacak alanı ve nesnenin yerini yaz; görselde yazı, logo ve ek nesne olmasın de. Başlığı Canva'da düzenlenebilir yazı olarak ekle.
-- Art arda görsel istenince Canva bekletebilir ("cooling down"). Bir görseli aynalayıp ya da kırpıp iki slaytta kullan, beklerken metni yerleştir.
+- Görsel istemini `sahne.md` içindeki kalıpla yaz. Başlığı görselin içine yazdırma, Canva'da düzenlenebilir yazı olarak ekle.
+- Art arda görsel istenince Canva bekletebilir ("cooling down"). Bir gönderi üç ya da dört görsel ister. Beklemek gerekiyorsa kullanıcıya söyle, sahneden vazgeçme.
+- Aynı boyutta fotoğraf değiştirirken `update_fill` kullan; silip yeniden eklemek yerleşimi bozar.
 - `add_image` kimlik döndürmez. Eklediğin görseli çevirmek için kimliğini `read-design` ile okuyup ikinci çağrıda işlem yap.
 - `update_fill` görselin aynalamasını sıfırlar, sonra yeniden `flip_media` uygula.
 - Yeni sayfayı `duplicate_page` ile aç, sonra kimlikleri yeniden oku.
 
 ## Teslimden önce
 
+- Her slaytta gerçek bir yer, malzeme ve ışık var mı?
+- Gölgeler aynı yöne mi düşüyor?
+- Bu kapak başka bir konuya da uyar mı? Uyuyorsa fikre dön.
 - Kapak 130 piksel genişlikte okunuyor mu?
 - Yalnız ilk iki slaydı gören biri konuyu söyleyebiliyor mu?
 - Yalnız başlıklar okununca gönderi anlaşılıyor mu?

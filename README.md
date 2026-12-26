@@ -21,7 +21,7 @@ HSD Carousel, verdiğiniz konuyu kaydırmalı bir Instagram gönderisine (carous
 1. **Araştırma:** Claude konuyu araştırır, yazacağı bilgileri kaynağından doğrular.
 2. **Metin:** Slaytların sırasını konuya göre kurar ve metni yazar.
 3. **Denetim:** Metni bir Python betiğiyle kontrol eder. Betik çeviri kokan cümleleri, kopuk anlatımı ve klişeleri bulur.
-4. **Tasarım:** Claude slaytları Canva'da kurar. Tasarımı sonradan elle değiştirebilirsiniz.
+4. **Tasarım:** Konuya özel bir fotoğraf sahnesi üretir, slaytları bu sahnenin üstüne Canva'da kurar. Tasarımı sonradan elle değiştirebilirsiniz.
 5. **Teslim:** Canva bağlantısını ve gönderi açıklamasını verir. Gönderiyi siz paylaşırsınız.
 
 ## Kurulum
