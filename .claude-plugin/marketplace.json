@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "hsd-carousel",
-      "source": "./plugins/hsd-carousel",
+      "source": "./",
       "description": "Öğrenci kulüpleri için Türkçe Instagram karuseli: konudan Canva taslağına kadar"
     }
   ]

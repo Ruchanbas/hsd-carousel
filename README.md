@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FRuchanbas%2Fhsd-carousel%2Fmain%2Fplugins%2Fhsd-carousel%2F.claude-plugin%2Fplugin.json&query=%24.version&label=s%C3%BCr%C3%BCm&style=flat-square&color=111111" alt="Sürüm">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FRuchanbas%2Fhsd-carousel%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=s%C3%BCr%C3%BCm&style=flat-square&color=111111" alt="Sürüm">
   <img src="https://img.shields.io/badge/Claude-skill-111111?style=flat-square" alt="Claude skill">
   <img src="https://img.shields.io/badge/lisans-MIT-111111?style=flat-square" alt="MIT lisansı">
 </p>
@@ -35,7 +35,7 @@ HSD Carousel, verdiğiniz konuyu kaydırmalı bir Instagram gönderisine (carous
 3. Depo adı olarak `Ruchanbas/hsd-carousel` yazın ve listeden **hsd-carousel** eklentisini ekleyin.
 4. Aynı sayfadan Canva hesabınızı bağlayın.
 
-Depo eklemek yerine dosyayla kurmak isterseniz [`hsd-carousel.skill`](hsd-carousel.skill) dosyasını indirip **Plugins > Add > Upload plugin** yolundan yükleyin. **Code > Download ZIP** ile inen dosya bütün depoyu içerir, Claude'a yüklenmez.
+Depo eklemek yerine dosyayla kurmak isterseniz [`hsd-carousel.skill`](hsd-carousel.skill) dosyasını indirip **Plugins > Add > Upload plugin** yolundan yükleyin.
 
 ### Claude Code
 
@@ -56,14 +56,14 @@ Kurulumdan sonra yeni bir sohbet açıp isteğinizi yazın.
 
 ## Örnekler
 
-[`ornek-metinler.md`](plugins/hsd-carousel/skills/hsd-carousel/examples/ornek-metinler.md) dosyasında baştan sona yazılmış iki gönderi metni vardır. [`ornekler.md`](plugins/hsd-carousel/skills/hsd-carousel/examples/ornekler.md) dosyası, bir cümlenin ilk hâli ile düzeltilmiş hâlini yan yana gösterir.
+[`ornek-metinler.md`](skills/hsd-carousel/examples/ornek-metinler.md) dosyasında baştan sona yazılmış iki gönderi metni vardır. [`ornekler.md`](skills/hsd-carousel/examples/ornekler.md) dosyası, bir cümlenin ilk hâli ile düzeltilmiş hâlini yan yana gösterir.
 
 ## Kulüp ayarları
 
 Beceri ayar yapmadan da çalışır, Claude eksik bilgiyi sohbette sorar. Kulübünüzün bilgilerini kalıcı olarak eklemek için:
 
 1. Depoyu fork'layın.
-2. [`kulup.md`](plugins/hsd-carousel/skills/hsd-carousel/references/kulup.md) dosyasına kulübün adını, logosunu, renklerini ve varsa düzenli serilerini yazın.
+2. [`kulup.md`](skills/hsd-carousel/references/kulup.md) dosyasına kulübün adını, logosunu, renklerini ve varsa düzenli serilerini yazın.
 3. Kurulumda `Ruchanbas` yerine kendi GitHub kullanıcı adınızı kullanın.
 
 ## Metin denetimi
@@ -71,7 +71,7 @@ Beceri ayar yapmadan da çalışır, Claude eksik bilgiyi sohbette sorar. Kulüb
 Betiği kendi metinleriniz için de çalıştırabilirsiniz. Python 3 dışında bir şey kurmanız gerekmez.
 
 ```bash
-cd plugins/hsd-carousel/skills/hsd-carousel/scripts
+cd skills/hsd-carousel/scripts
 python3 denetle.py metin.txt
 ```
 
