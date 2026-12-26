@@ -1,0 +1,12 @@
+{
+  "name": "ruchanbas",
+  "description": "Ruchanbas tarafından geliştirilen Claude becerileri",
+  "owner": { "name": "Ruchanbas" },
+  "plugins": [
+    {
+      "name": "hsd-carousel",
+      "source": "./plugins/hsd-carousel",
+      "description": "Öğrenci kulüpleri için Türkçe Instagram karuseli: konudan Canva taslağına kadar"
+    }
+  ]
+}
