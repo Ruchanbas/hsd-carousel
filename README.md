@@ -20,7 +20,7 @@ HSD Carousel, verdiğiniz konuyu kaydırmalı bir Instagram gönderisine (carous
 
 1. **Araştırma:** Claude konuyu araştırır, yazacağı bilgileri kaynağından doğrular.
 2. **Metin:** Konuya uyan seriyi seçer ve slaytların metnini yazar.
-3. **Denetim:** İki Python betiği metni çeviri kokan cümlelere, klişelere ve slayt sırasına karşı kontrol eder.
+3. **Denetim:** Metni iki Python betiğiyle kontrol eder. Betikler çeviri kokan cümleleri, klişeleri ve slayt sırasındaki hataları bulur.
 4. **Tasarım:** Claude slaytları Canva'da kurar. Tasarımı sonradan elle değiştirebilirsiniz.
 5. **Teslim:** Canva bağlantısını ve gönderi açıklamasını verir. Gönderiyi siz paylaşırsınız.
 
@@ -83,7 +83,7 @@ python3 denetle.py metin.txt   # dil ve anlatım
 python3 mimari.py metin.txt    # slayt sırası
 ```
 
-Metnin nasıl yazılacağı betiklerin başında anlatılır. Betikleri değiştirirseniz ikisini de `--sina` seçeneğiyle çalıştırıp testlerin geçtiğini kontrol edin.
+Metni hangi düzende yazacağınızı betiklerin ilk satırlarında bulabilirsiniz. Betikleri değiştirirseniz ikisini de `--sina` seçeneğiyle çalıştırıp testlerin geçtiğini kontrol edin.
 
 ## Sık sorulan sorular
 
